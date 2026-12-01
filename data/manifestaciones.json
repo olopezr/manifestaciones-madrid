@@ -2232,6 +2232,21 @@
     ]
   },
   {
+    "fecha": "2026-12-01",
+    "hora": "09:30",
+    "horaFin": "14:00",
+    "lugar": "Albufera",
+    "recorrido": "Albufera → Asamblea",
+    "tipo": "Manifestación",
+    "titulo": "Manifestación Albufera - Asamblea",
+    "motivo": "Desvíos de EMT (09:30–14:00): líneas 10, 24, 54, 57, 58, 103, 111, 136, 144 y 310",
+    "convocantes": null,
+    "estado": "confirmada",
+    "fuente": "Aviso EMT (CRTM)",
+    "fuenteUrl": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-emt/01_12_2026-desvio-lineas-emt-manifestacion-albufera-asamblea/?lang=es",
+    "id": "2026-12-01-albufera"
+  },
+  {
     "fecha": "2026-12-02",
     "hora": null,
     "horaFin": null,
