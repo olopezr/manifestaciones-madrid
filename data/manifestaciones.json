@@ -2264,7 +2264,7 @@
   },
   {
     "fecha": "2026-12-10",
-    "hora": null,
+    "hora": "18:00",
     "horaFin": null,
     "lugar": "Madrid (lugar por concretar)",
     "recorrido": null,
@@ -2275,6 +2275,7 @@
     "estado": "por-confirmar",
     "fuente": "Cubainformación",
     "fuenteUrl": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOY1h6Vjl4TmE4cmNpbGRleDNiVElMYlRpWDZHak5SUnZDZFR0RDY3dlZuSmNGOVhoT3hFZngyM1pNa0lUclVFdmk4NHN2aWtfdGpNSjhFQ3Y1WTh0N1dTVkpFVnJQMXptdnU3ZEp1MGxTUFNkQ2xtbGJmM2NSN1A5UkhNLVQtMW9qR0V3bFFhZnlCcF9MS3B5QllST05odDEzeEFDQ3FfTnFoYlBjSFFzdnRqUW1UbGsxSVNtY0VHQ3piM29mQ3lQNXRkd2hOazItWm5UWWJqVG5xU3pUQnB0ZFVzOWQ4dHZpN0FpTXRDNzBQUVhvRHY3X1dxdUU2MUlkN1d2MWFMb05iTG5kbGdJa2FrUlFmWlRldnZua0xqMURZSUdRaTF5NmNKNTJLaGo1SExHZHFvNl8zRTQ?oc=5",
-    "id": "2026-12-10-madrid-lugar-por-concretar"
+    "id": "2026-12-10-madrid-lugar-por-concretar",
+    "otrasFuentes": []
   }
 ]
