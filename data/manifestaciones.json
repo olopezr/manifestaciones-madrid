@@ -2263,6 +2263,36 @@
     "otrasFuentes": []
   },
   {
+    "fecha": "2026-12-09",
+    "hora": null,
+    "horaFin": null,
+    "lugar": "Madrid (lugar por concretar)",
+    "recorrido": null,
+    "tipo": "Concentración",
+    "titulo": "Huelga de médicos en Madrid: paros desde el miércoles 9 y concentración el jueves 10",
+    "motivo": null,
+    "convocantes": null,
+    "estado": "por-confirmar",
+    "fuente": "Qué.es",
+    "fuenteUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12SXdrMjUtNS1oOVF0S2loV0hzUWJJd1FVV05ERk1SckxBU19yS3M0UFViZkd3SkZ2STNfQjJReldiczlUWUhEOE5vUGQ5cWVLc3FkSmFkRDlGWEtwZDRhaXdqMm54d3VMa3VfQU1nYUh3ckxwWHhv?oc=5",
+    "id": "2026-12-09-madrid-lugar-por-concretar"
+  },
+  {
+    "fecha": "2026-12-09",
+    "hora": null,
+    "horaFin": null,
+    "lugar": "Moncloa",
+    "recorrido": null,
+    "tipo": "Huelga / movilización",
+    "titulo": "Huelga sanidad Madrid: 72 horas de paro desde el 9 de diciembre en Primaria y SUMMA 112",
+    "motivo": null,
+    "convocantes": null,
+    "estado": "por-confirmar",
+    "fuente": "MONCLOA.COM",
+    "fuenteUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT05uMWdraU93THkzSDZSUzh1SDh3Ni1zOVJQZlVlYWVCZ0J2UWZ1bUM0U2dRTWk5NkNROTdYeC1uWG1rUU5CX1NkaXo5NTdrSU52cHd0ZWlNSVRnczhUNmtSNXo5ZGEzMUZ0dkYya0hwYVRJRGc2dHhid0h1c2lldQ?oc=5",
+    "id": "2026-12-09-moncloa"
+  },
+  {
     "fecha": "2026-12-10",
     "hora": "18:00",
     "horaFin": null,
@@ -2280,6 +2310,10 @@
       {
         "fuente": "El Confidencial",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVWJubnpVNzExOGRWRlRXeERPUVZlVlpMT09GTUNiZWdWUUFwMi1UaVhOcjRyZzNsOW1pdnVyU294WklzdWlRZ09hbTZ0R05EMl9pdWc3ZWRnY1ZOUmFJTlRkSEFlbVhsdjF1V2JrQV9SbHNVcEpreDdqbGxGSWZyYllUZEN3NUh5TC1QZl92VWJ3NDlhRUdzOW93bHNDb05BSzBicUhTTGtQbEJ0?oc=5"
+      },
+      {
+        "fuente": "insurgente.org",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbXREb3dvRDRocW96c0hKMmZwbG9Ucmg1Z1hIcDRSMjM1Zk53Y2lsbWhBbk1ZZ0Z5N1c0V2xoT2pfN0s2SXA5dUp1WHBYbkNoZHJMTmU1VHBwT0M0V3lvSHF5eWxOQnpqUzQtOEE2dE56ZzZkZjV0WVY3Y3gtYmU1eGZSME4tS2FxbU93RFZuM2p2b0ViUlE?oc=5"
       }
     ]
   }
