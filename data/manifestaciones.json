@@ -2322,6 +2322,21 @@
     ]
   },
   {
+    "fecha": "2026-12-12",
+    "hora": "17:30",
+    "horaFin": "21:00",
+    "lugar": "Príncipe de Vergara",
+    "recorrido": null,
+    "tipo": "Manifestación",
+    "titulo": "Manifestación Príncipe de Vergara",
+    "motivo": "Desvíos de EMT (17:30–21:00): líneas 1, 2, 12, 15, 20, 21, 28, 29, 43, 52, 53, 61, 72, 74, 14, 152 y Exprés Aeropuerto",
+    "convocantes": null,
+    "estado": "confirmada",
+    "fuente": "Aviso EMT (CRTM)",
+    "fuenteUrl": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-emt/12_12_2026-desvio-lineas-emt-manifestacion-principe-de-vergara/?lang=es",
+    "id": "2026-12-12-principe-de-vergara"
+  },
+  {
     "fecha": "2026-12-13",
     "hora": null,
     "horaFin": null,
