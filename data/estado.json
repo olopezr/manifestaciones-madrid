@@ -1,6 +1,6 @@
 {
-  "nota": "11 de 14 fuentes consultadas",
-  "ultimaComprobacion": "2026-12-08T23:34:52.053Z",
+  "nota": "10 de 14 fuentes consultadas",
+  "ultimaComprobacion": "2026-12-10T03:04:41.663Z",
   "fuentesConsultadas": [
     "Avisos EMT (CRTM)",
     "Google Noticias",
@@ -11,25 +11,25 @@
     "ABC Madrid",
     "El Mundo Madrid",
     "Infobae España",
-    "UGT",
     "FRAVM (asociaciones vecinales)"
   ],
   "fuentesSinAcceso": [
     "Ayuntamiento de Madrid",
     "Incidencias de tráfico (Informo)",
-    "El Diario de Madrid"
+    "El Diario de Madrid",
+    "UGT"
   ],
   "ultimoAccesoFuentes": {
-    "Avisos EMT (CRTM)": "2026-12-08T23:34:52.053Z",
-    "Google Noticias": "2026-12-08T23:34:52.053Z",
-    "Bing Noticias": "2026-12-08T23:34:52.053Z",
-    "eldiario.es Madrid": "2026-12-08T23:34:52.053Z",
-    "El Mundo Madrid": "2026-12-08T23:34:52.053Z",
-    "Infobae España": "2026-12-08T23:34:52.053Z",
+    "Avisos EMT (CRTM)": "2026-12-10T03:04:41.663Z",
+    "Google Noticias": "2026-12-10T03:04:41.663Z",
+    "Bing Noticias": "2026-12-10T03:04:41.663Z",
+    "eldiario.es Madrid": "2026-12-10T03:04:41.663Z",
+    "El Mundo Madrid": "2026-12-10T03:04:41.663Z",
+    "Infobae España": "2026-12-10T03:04:41.663Z",
     "UGT": "2026-12-08T23:34:52.053Z",
-    "FRAVM (asociaciones vecinales)": "2026-12-08T23:34:52.053Z",
-    "Europa Press Madrid": "2026-12-08T23:34:52.053Z",
-    "20minutos Madrid": "2026-12-08T23:34:52.053Z",
-    "ABC Madrid": "2026-12-08T23:34:52.053Z"
+    "FRAVM (asociaciones vecinales)": "2026-12-10T03:04:41.663Z",
+    "Europa Press Madrid": "2026-12-10T03:04:41.663Z",
+    "20minutos Madrid": "2026-12-10T03:04:41.663Z",
+    "ABC Madrid": "2026-12-10T03:04:41.663Z"
   }
 }

@@ -2314,7 +2314,26 @@
       {
         "fuente": "insurgente.org",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbXREb3dvRDRocW96c0hKMmZwbG9Ucmg1Z1hIcDRSMjM1Zk53Y2lsbWhBbk1ZZ0Z5N1c0V2xoT2pfN0s2SXA5dUp1WHBYbkNoZHJMTmU1VHBwT0M0V3lvSHF5eWxOQnpqUzQtOEE2dE56ZzZkZjV0WVY3Y3gtYmU1eGZSME4tS2FxbU93RFZuM2p2b0ViUlE?oc=5"
+      },
+      {
+        "fuente": "Bing Noticias",
+        "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a16bff41243568c9267fd8063ee9d&url=https%3a%2f%2finsurgente.org%2f10-de-diciembre-madrid-concentracion-en-apoyo-a-cuba-revolucionaria%2f&c=14757203550977811948&mkt=es-us"
       }
     ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": null,
+    "horaFin": null,
+    "lugar": "Madrid (lugar por concretar)",
+    "recorrido": null,
+    "tipo": "Manifestación",
+    "titulo": "Manifestaciones contra las incineradoras de Titulcia y Valdemingómez: horarios y lugares del 11 al 13 de diciembre",
+    "motivo": null,
+    "convocantes": null,
+    "estado": "por-confirmar",
+    "fuente": "El Diario de Madrid",
+    "fuenteUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZzdoWkNiRkx6c1BhbndpOEVRNlo2MXBxMkhad3dhWXpzQUF1ejZjZldXTEpJZmVsZG00ckpCSHBoWVZUMUFlRGFBVXVseXFaN2NNQmZqMGZ6ejNFZmxqaXVPWmxRdFFkazFfLXUzOURYV3hUS0VvZktDSVRNUERORnNBX3Jva1NZa09yQUhoSzVNczRFMFd5emxmQjNIVmtiUU5kdV8wNUxCTU9IT29WYlhwTk1rWjZBY1hHaXVxU0dGRV9jeElmV1FEbkRmeHdEUWxBetIB2gFBVV95cUxPRmgxTmZpS0w2TXF4NHF5ZENVMnl2OHFTN1R0a3RmRExYSkx0NEUwQzNPM0Fuem12ZjNsdGwtM0lZYWVYS0RtSkJ5SlRVbXpwY29TME9LUnVzRFRBN1Fad21TSXFZNDJqaDNDOVU5UXBYY2FMYmExR3p5akV3MW5Cc0pld2dNTDJRZ05sQWlHLXkxV1lQek12YXA0MllsekM1Wnl6eUprdnRKckZPUC1MRm1nZ2wzYlpjNlpReHdBMEZ0UkpwMDY5Mnh2U3J3QkxuZ3hTY00zX1Y2dw?oc=5",
+    "id": "2026-12-13-madrid-lugar-por-concretar"
   }
 ]
