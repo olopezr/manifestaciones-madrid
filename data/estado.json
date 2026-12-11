@@ -1,9 +1,8 @@
 {
   "nota": "11 de 14 fuentes consultadas",
-  "ultimaComprobacion": "2026-12-10T18:15:13.684Z",
+  "ultimaComprobacion": "2026-12-11T09:17:38.532Z",
   "fuentesConsultadas": [
     "Avisos EMT (CRTM)",
-    "Google Noticias",
     "Bing Noticias",
     "Europa Press Madrid",
     "20minutos Madrid",
@@ -12,7 +11,8 @@
     "El Mundo Madrid",
     "Infobae España",
     "UGT",
-    "FRAVM (asociaciones vecinales)"
+    "FRAVM (asociaciones vecinales)",
+    "Google Noticias (en las últimas 24 h)"
   ],
   "fuentesSinAcceso": [
     "Ayuntamiento de Madrid",
@@ -20,16 +20,16 @@
     "El Diario de Madrid"
   ],
   "ultimoAccesoFuentes": {
-    "Avisos EMT (CRTM)": "2026-12-10T18:15:13.684Z",
+    "Avisos EMT (CRTM)": "2026-12-11T09:17:38.532Z",
     "Google Noticias": "2026-12-10T18:15:13.684Z",
-    "Bing Noticias": "2026-12-10T18:15:13.684Z",
-    "eldiario.es Madrid": "2026-12-10T18:15:13.684Z",
-    "El Mundo Madrid": "2026-12-10T18:15:13.684Z",
-    "Infobae España": "2026-12-10T18:15:13.684Z",
-    "UGT": "2026-12-10T18:15:13.684Z",
-    "FRAVM (asociaciones vecinales)": "2026-12-10T18:15:13.684Z",
-    "Europa Press Madrid": "2026-12-10T18:15:13.684Z",
-    "20minutos Madrid": "2026-12-10T18:15:13.684Z",
-    "ABC Madrid": "2026-12-10T18:15:13.684Z"
+    "Bing Noticias": "2026-12-11T09:17:38.532Z",
+    "eldiario.es Madrid": "2026-12-11T09:17:38.532Z",
+    "El Mundo Madrid": "2026-12-11T09:17:38.532Z",
+    "Infobae España": "2026-12-11T09:17:38.532Z",
+    "UGT": "2026-12-11T09:17:38.532Z",
+    "FRAVM (asociaciones vecinales)": "2026-12-11T09:17:38.532Z",
+    "Europa Press Madrid": "2026-12-11T09:17:38.532Z",
+    "20minutos Madrid": "2026-12-11T09:17:38.532Z",
+    "ABC Madrid": "2026-12-11T09:17:38.532Z"
   }
 }
