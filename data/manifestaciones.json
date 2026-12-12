@@ -2334,7 +2334,13 @@
     "estado": "confirmada",
     "fuente": "Aviso EMT (CRTM)",
     "fuenteUrl": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-emt/12_12_2026-desvio-lineas-emt-manifestacion-principe-de-vergara/?lang=es",
-    "id": "2026-12-12-principe-de-vergara"
+    "id": "2026-12-12-principe-de-vergara",
+    "otrasFuentes": [
+      {
+        "fuente": "Telemadrid",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVhackR4cFRaVnk4WU11VXN3eFVZbVJnZWhicjBseDd1RDdPY2R4TFczWUxBd1dIQzJCeGRWeldmWUZYZUZhZW54ZkM0VnVMT21CS2NzRUVwU3QzU3ZkbXNEbHplSDBEcUFXTDBkc0pNa2x3YXlBT3FtSkJveVNMTGluM2o3RzR1MWJxY1c3TGxSVFhxREVsMjFIRVpUcC1ab3JCN0RB0gGrAUFVX3lxTE1wTFJSN09fa0J2VnBCVTJTSVlIQlFUSTVuRzVFN1Y2ejktdENKOGlpWEhQN0tBZGpCdmxmb1ExMzFXMzRtaENxbHFJdzNxWnM1VFVha1lYeW43eW9NNVNwY0FPQ3RSSEN6LXI3S1FTcWx1TUdWSzBlV2l3LWt3X0Z4UDJqZlk4Q1VaRzRNS3I3V2kwemlPS21ibU9qVi1ESjU3MWJkUEduN19HRQ?oc=5"
+      }
+    ]
   },
   {
     "fecha": "2026-12-13",
@@ -2364,7 +2370,13 @@
     "estado": "por-confirmar",
     "fuente": "El Diario de Madrid",
     "fuenteUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZzdoWkNiRkx6c1BhbndpOEVRNlo2MXBxMkhad3dhWXpzQUF1ejZjZldXTEpJZmVsZG00ckpCSHBoWVZUMUFlRGFBVXVseXFaN2NNQmZqMGZ6ejNFZmxqaXVPWmxRdFFkazFfLXUzOURYV3hUS0VvZktDSVRNUERORnNBX3Jva1NZa09yQUhoSzVNczRFMFd5emxmQjNIVmtiUU5kdV8wNUxCTU9IT29WYlhwTk1rWjZBY1hHaXVxU0dGRV9jeElmV1FEbkRmeHdEUWxBetIB2gFBVV95cUxPRmgxTmZpS0w2TXF4NHF5ZENVMnl2OHFTN1R0a3RmRExYSkx0NEUwQzNPM0Fuem12ZjNsdGwtM0lZYWVYS0RtSkJ5SlRVbXpwY29TME9LUnVzRFRBN1Fad21TSXFZNDJqaDNDOVU5UXBYY2FMYmExR3p5akV3MW5Cc0pld2dNTDJRZ05sQWlHLXkxV1lQek12YXA0MllsekM1Wnl6eUprdnRKckZPUC1MRm1nZ2wzYlpjNlpReHdBMEZ0UkpwMDY5Mnh2U3J3QkxuZ3hTY00zX1Y2dw?oc=5",
-    "id": "2026-12-13-madrid-lugar-por-concretar"
+    "id": "2026-12-13-madrid-lugar-por-concretar",
+    "otrasFuentes": [
+      {
+        "fuente": "Gacetín Madrid",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTQ4dExCTzYtSHVDOHNrTzByeVhpdFhSYkJzMnhDc1RlTWNkNFRsREFoM3ZNTVRMVDFIWWxTOVZwQUw5SjRVbmRvazJFOFNfcERFeGxmUnF5MEtaaGVXQ29GQ3M4RS1tVk50R01LaUhNTXBKdTVEdjhsLW1feW90T1pTanFYRkUwcm9DMFl6emFhUGpiV2M2dDg1QzFQTmRO?oc=5"
+      }
+    ]
   },
   {
     "fecha": "2026-12-26",
