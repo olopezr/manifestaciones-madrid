@@ -2387,6 +2387,36 @@
     ]
   },
   {
+    "fecha": "2026-12-15",
+    "hora": "11:30",
+    "horaFin": "15:00",
+    "lugar": "Alcalá",
+    "recorrido": "Alcalá → Santa Engracia",
+    "tipo": "Manifestación",
+    "titulo": "Manifestación Alcalá - Santa Engracia",
+    "motivo": "Desvíos de EMT (11:30–15:00)",
+    "convocantes": null,
+    "estado": "confirmada",
+    "fuente": "Aviso EMT (CRTM)",
+    "fuenteUrl": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-emt/15_12_2026-desvio-lineas-emt-manifestacion-alcala-santa-engracia/?lang=es",
+    "id": "2026-12-15-alcala"
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "16:30",
+    "horaFin": "19:00",
+    "lugar": "av. Las Águilas",
+    "recorrido": "av. Las Águilas → General Ricardos",
+    "tipo": "Manifestación",
+    "titulo": "Manifestación av. Las Águilas - General Ricardos",
+    "motivo": "Desvíos de EMT (16:30–19:00)",
+    "convocantes": null,
+    "estado": "confirmada",
+    "fuente": "Aviso EMT (CRTM)",
+    "fuenteUrl": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-emt/16_12_2026-desvio-lineas-emt-manifestacion-av-las-aguilas-general-ricardos/?lang=es",
+    "id": "2026-12-16-av-las-aguilas"
+  },
+  {
     "fecha": "2026-12-26",
     "hora": null,
     "horaFin": null,
