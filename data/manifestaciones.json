@@ -2420,7 +2420,13 @@
     "estado": "confirmada",
     "fuente": "Aviso EMT (CRTM)",
     "fuenteUrl": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-emt/16_12_2026-desvio-lineas-emt-manifestacion-av-las-aguilas-general-ricardos/?lang=es",
-    "id": "2026-12-16-av-las-aguilas"
+    "id": "2026-12-16-av-las-aguilas",
+    "otrasFuentes": [
+      {
+        "fuente": "El Confidencial",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTnNyenpYVl9JN2FaQXRKUXAyUGpYZ1hYSXIzQUZLb3FfTDk0M3k1ZWdpTnBjWXRhMnV5Vmp0SnZNckt0ajh0elFDamlyb0x4cVVaXzJBenNsZ1NxSll2WTZ5bTREbnpWQV9OUjhEZTBHWTd4bTNyY25vTmc0R2kyOTN3LXVLa01oNVFoRllRY0p2Rl9ibmlDOVVWT0FfS1BkRUJiYndKZFJqRVpPTkpscFZwRUpZY1hBOXpPcF9kR0xHLUJ3UzNHRmhCZFVpS2lkeVA4?oc=5"
+      }
+    ]
   },
   {
     "fecha": "2026-12-26",
