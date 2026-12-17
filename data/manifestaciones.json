@@ -2429,6 +2429,21 @@
     ]
   },
   {
+    "fecha": "2026-12-17",
+    "hora": null,
+    "horaFin": null,
+    "lugar": "Madrid (lugar por concretar)",
+    "recorrido": null,
+    "tipo": "Manifestación",
+    "titulo": "Más de 20 calles de Madrid estarán cortadas al tráfico hoy, jueves 17 de diciembre, por seis manifestaciones: horarios y calles afectadas",
+    "motivo": null,
+    "convocantes": null,
+    "estado": "por-confirmar",
+    "fuente": "El Confidencial",
+    "fuenteUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEpvUE1HS1lWdXRXSTEyZ2tqUXh6VnVWUEJ4c2laOVhBNzdUNEM4dHk4WjhpajdUeGxuWmFEWXJJdGxGNGVNLTNYUXBfc2VlR1lRbUtiRGd6MUxVaWVSc3A4ZW5BejA4SUhUUjh0aGdIUDhMYzVMcENNSnBaUGhJV1hKT1V2ZkduUEthRUpiZUYyT1l6MEUyUEVNYS00c0J2LS1YVVdhdklJaDdJZWdYVy1SNmxSRVZqdjR1bmRCODJfNzV1VWhBaFFfX0FVOHFtb0ZLOQ?oc=5",
+    "id": "2026-12-17-madrid-lugar-por-concretar"
+  },
+  {
     "fecha": "2026-12-26",
     "hora": null,
     "horaFin": null,
