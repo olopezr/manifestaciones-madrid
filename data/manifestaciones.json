@@ -2444,6 +2444,21 @@
     "id": "2026-12-17-madrid-lugar-por-concretar"
   },
   {
+    "fecha": "2026-12-17",
+    "hora": null,
+    "horaFin": null,
+    "lugar": "Vallecas",
+    "recorrido": null,
+    "tipo": "Huelga / movilización",
+    "titulo": "Los profesores en huelga organizan una rave en la Cámara de Vallecas para reprobar las cuentas de Ayuso y la \"asfixia\" en educación",
+    "motivo": null,
+    "convocantes": null,
+    "estado": "por-confirmar",
+    "fuente": "20minutos Madrid",
+    "fuenteUrl": "https://www.20minutos.es/madrid/los-profesores-huelga-organizan-una-rave-camara-vallecas-para-reprobar-las-cuentas-ayuso-asfixia-educacion_7074749_0.html",
+    "id": "2026-12-17-vallecas"
+  },
+  {
     "fecha": "2026-12-26",
     "hora": null,
     "horaFin": null,
