@@ -2474,6 +2474,21 @@
     "id": "2026-12-18-madrid-lugar-por-concretar"
   },
   {
+    "fecha": "2026-12-18",
+    "hora": null,
+    "horaFin": null,
+    "lugar": "Gran Vía",
+    "recorrido": "Gran Vía → Calle Alcalá → Castellana → Cibeles",
+    "tipo": "Manifestación",
+    "titulo": "Cortes de tráfico en Madrid hoy, viernes 18 de diciembre: calles afectadas por las manifestaciones, horarios y restricciones por Navidad",
+    "motivo": null,
+    "convocantes": null,
+    "estado": "por-confirmar",
+    "fuente": "Bing Noticias",
+    "fuenteUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b252bb881284fa4814efba0c970cc22&url=https%3a%2f%2fwww.msn.com%2fes-es%2fnoticias%2fother%2fcortes-de-tr%25C3%25A1fico-en-madrid-hoy-viernes-18-de-diciembre-calles-afectadas-por-las-manifestaciones-horarios-y-restricciones-por-navidad%2far-AA2jPT9w&c=4152081905964218103&mkt=es-us",
+    "id": "2026-12-18-gran-via"
+  },
+  {
     "fecha": "2026-12-26",
     "hora": null,
     "horaFin": null,
