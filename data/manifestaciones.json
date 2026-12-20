@@ -2519,6 +2519,21 @@
     ]
   },
   {
+    "fecha": "2026-12-24",
+    "hora": null,
+    "horaFin": null,
+    "lugar": "Madrid (lugar por concretar)",
+    "recorrido": null,
+    "tipo": "Convocatoria",
+    "titulo": "Avance semanal de ‘La promesa’ del lunes 21 al jueves 24 de diciembre: Leocadia es detenida por el asesinato de Trini y Ricardo se marcha a ",
+    "motivo": null,
+    "convocantes": null,
+    "estado": "por-confirmar",
+    "fuente": "Infobae España",
+    "fuenteUrl": "https://www.infobae.com/espana/2026/12/20/avance-semanal-de-la-promesa-del-lunes-21-al-jueves-24-de-diciembre-leocadia-es-detenida-por-el-asesinato-de-trini-y-ricardo-se-marcha-a-madrid/",
+    "id": "2026-12-24-madrid-lugar-por-concretar"
+  },
+  {
     "fecha": "2026-12-26",
     "hora": null,
     "horaFin": null,
