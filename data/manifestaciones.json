@@ -2519,6 +2519,21 @@
     ]
   },
   {
+    "fecha": "2026-12-21",
+    "hora": null,
+    "horaFin": null,
+    "lugar": "Madrid (lugar por concretar)",
+    "recorrido": null,
+    "tipo": "Convocatoria",
+    "titulo": "Ayuso denuncia que Sánchez se marcha «abrazado a la corrupción» con un «autoindulto»",
+    "motivo": null,
+    "convocantes": null,
+    "estado": "por-confirmar",
+    "fuente": "ABC Madrid",
+    "fuenteUrl": "https://www.abc.es/espana/madrid/ayuso-denuncia-sanchez-marcha-abrazado-corrupcion-indulto-20261221121455-nt.html",
+    "id": "2026-12-21-madrid-lugar-por-concretar"
+  },
+  {
     "fecha": "2026-12-24",
     "hora": null,
     "horaFin": null,
