@@ -2561,6 +2561,12 @@
     "estado": "por-confirmar",
     "fuente": "La Bandera",
     "fuenteUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUURuU2dZYkViOTI0WjY5cE5udkVyR0Fvc0lBb2tmSmw1Wjd3czB4ODl5MnRoSERvSXdWOXBpYVVtMk1TeUlERjllek9IenJIa0pRdXN1TWFuYk4zMHYtZ0RtOFR0SjZjTzBJOGE1TUNIVUplUnNCT296a2lEOVAwWHV3MjB1Qkp0VHBJODNLZkl1YnpnV2J2cHkwVjhEX1pWY1pMMUxYSWYtV2lVOFhwY05law?oc=5",
-    "id": "2026-12-26-madrid-lugar-por-concretar"
+    "id": "2026-12-26-madrid-lugar-por-concretar",
+    "otrasFuentes": [
+      {
+        "fuente": "Kaos en la Red",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd3BPZlZiS0VlaDBkcUVrNlBaa1dKdjZmOHJ1c2RnLWhYQzYyU2ExTkRLajJ1Mnl5VzFMRUtsazVyMFZEQVRpTDRQUmI4c1Y1Y3FBTk5tY29oQXQyakdscWVWeHoyMm1yQXVUelUzck90Szc5LWYxalVDam9Ha21XeDY0Zw?oc=5"
+      }
+    ]
   }
 ]
