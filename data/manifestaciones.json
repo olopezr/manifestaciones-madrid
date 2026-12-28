@@ -2568,5 +2568,35 @@
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd3BPZlZiS0VlaDBkcUVrNlBaa1dKdjZmOHJ1c2RnLWhYQzYyU2ExTkRLajJ1Mnl5VzFMRUtsazVyMFZEQVRpTDRQUmI4c1Y1Y3FBTk5tY29oQXQyakdscWVWeHoyMm1yQXVUelUzck90Szc5LWYxalVDam9Ha21XeDY0Zw?oc=5"
       }
     ]
+  },
+  {
+    "fecha": "2026-12-28",
+    "hora": "16:00",
+    "horaFin": "21:30",
+    "lugar": "pº del Prado-Gran Vía",
+    "recorrido": null,
+    "tipo": "Manifestación",
+    "titulo": "Manifestación pº del Prado-Gran Vía",
+    "motivo": "Desvíos de EMT (16:00–21:30): líneas 001, 002, 1, 2, 3, 5, 9, 10, 14, 15, 20, 27, 34, 37, 44, 45, 46, 51, 52, 53, 74, 75, 133, 146, 147, 148, 150, C03, E1 y Exprés Aeropuerto",
+    "convocantes": null,
+    "estado": "confirmada",
+    "fuente": "Aviso EMT (CRTM)",
+    "fuenteUrl": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-emt/28_12_2026-desv%C3%ADo-l%C3%ADneas-emt-manifestaci%C3%B3n-p%C2%BA-del-prado-gran-v%C3%ADa/?lang=es",
+    "id": "2026-12-28-p-del-prado-gran-via"
+  },
+  {
+    "fecha": "2026-12-30",
+    "hora": "07:30",
+    "horaFin": "15:00",
+    "lugar": "Cibeles-Neptuno",
+    "recorrido": null,
+    "tipo": "Manifestación",
+    "titulo": "Manifestación Cibeles-Neptuno",
+    "motivo": "Desvíos de EMT (07:30–15:00): líneas 001, 002, 1, 2, 5, 6, 9, 10, 14, 15, 20, 26, 27, 32, 34, 37, 45, 50, 51, 52, 53, 65, 74, 146, 150, C03, E1, M1, M3 y Exprés Aeropuerto",
+    "convocantes": null,
+    "estado": "confirmada",
+    "fuente": "Aviso EMT (CRTM)",
+    "fuenteUrl": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-emt/30_12_2026-desvio-lineas-emt-manifestacion-cibeles-neptuno/?lang=es",
+    "id": "2026-12-30-cibeles-neptuno"
   }
 ]
