@@ -2582,7 +2582,13 @@
     "estado": "confirmada",
     "fuente": "Aviso EMT (CRTM)",
     "fuenteUrl": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-emt/28_12_2026-desv%C3%ADo-l%C3%ADneas-emt-manifestaci%C3%B3n-p%C2%BA-del-prado-gran-v%C3%ADa/?lang=es",
-    "id": "2026-12-28-p-del-prado-gran-via"
+    "id": "2026-12-28-p-del-prado-gran-via",
+    "otrasFuentes": [
+      {
+        "fuente": "elDiario.es",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWExSYkp1RjZxdlFQVWp4OTAySjFqLV9URXBxZXpsQmtSa2FRV05TVlNDX1FQa002dEM0OWhEYU9ERFhaQmpWTXUxVEM2UHRNX0UzTGdBSmt0RGtaVjlIWXYzdXBpby1vTXRTbThjTzNOWTlPY2F1UGUwTVRjcXc5SVZtNG9qa1U5aEEtU29OcUZ2R05Ya3g2Rjhzd2xZRC03eDVQMjZjWUNHMkFEWnlpWUZnLV9CeWfSAbwBQVVfeXFMTng5NWFuT1lIWndnWDN3Qjdob1dJTkxKZDR6VDNCeVRIQUYyTVBUd1VleHBNcUNBTXZxekR6cW9mYjlUREtJMWtxS1VLMXJjb3V4WjJuOXZYd1pLYkZOajdKQ25sRXNId2Fibm1xMnpzSUVRY0xCVjZ4bjdIdktLUTZvLXV4bGN0bXVNWmxYNHFsWlBia2NpM19adVNTNEtuR1c1RUJFM3dIZnpQZkJmcVljeklaQm1ZVWdtbXo?oc=5"
+      }
+    ]
   },
   {
     "fecha": "2026-12-30",
