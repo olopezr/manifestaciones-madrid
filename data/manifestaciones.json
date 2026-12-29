@@ -2621,6 +2621,39 @@
   },
   {
     "fecha": "2026-12-30",
+    "hora": "18:00",
+    "horaFin": null,
+    "lugar": "Madrid (lugar por concretar)",
+    "recorrido": null,
+    "tipo": "Manifestación",
+    "titulo": "El PSOE se suma a la manifestación de este miércoles en Madrid contra el ataque de EEUU a Cuba",
+    "motivo": null,
+    "convocantes": null,
+    "estado": "por-confirmar",
+    "fuente": "Demócrata",
+    "fuenteUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU3FiLTdMczNEU0pRdm1hM19aVnJvU0R3Yzk1bC1JV1o4ZUxtSUdIb2Ric1QwcnNJZFNWeE1BVzFid0xnZ3RuZ0o0YTYxX2tyY0twekh3RVBRbnFVcDZtZGhHcGRBOWtWRFgzSy1SOXBaTndPakV6Z1FDcUxZRG91emduelNsQjFkdnZTWldyekc2RHNocTdCVC01ZGJDQ3lHTnMzeVB2SkdEb0RWRXlna3lWcFBOTmlsRTBydXB2N2MzNUV2S19HbtIBzgFBVV95cUxQVm55R3d6N1dydy1HS2NMcEx2dXFET1F6MmJWYkZxNHJPU2dtMGl6UXZ5VFpGUnRfbE4tazBOcDB5U1BJQnZ2d0ljMzRnRmVid0VrNkRoMTRmeEpEcVJvdTlDSGE2eEZZaTRaRC1ZdkVvRDVvVnh0WVFOQVNEZTNNeUZWdEF5d1BhLVg4Y1Zhb0VCZ29nY19CU1NQNEpJSm00U0F2T01HNlo4cFdDb1RlU3NKeXBBeUtxZzVGSGpfa29qcHBBeEhvcHhKamZGZw?oc=5",
+    "id": "2026-12-30-madrid-lugar-por-concretar",
+    "otrasFuentes": [
+      {
+        "fuente": "Cubainformación",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYWxzbXBSWkp4WFlMbmNZcXFPSmlGYXJ2NlAzOW85cVVyN19ILUVuY3FQWkx6c3p1OWdHOGozRnFydHVUYTZtRkxGZVNWQlNMRGhaUTZjR0dQQlBhZkZVYXI1Q3VqNllkVlhFLVQxeE41cVlWUzhaUG4zX2Fac1ZJQlhUWXJVVmh1b1NzNXpfaUk4a3IzM2RjbHI5OXhUZFBXZFFwRnh1SEl5WXBUaTZrZ3JLSy10dUxWdlpUR2FjQmFyaW9KVnZ0TnM5TGZCOUQ3NFd1RlBnMmZJdWZFYjlVNGNVamNzVWJ4S0MtS1o3TlVXb2ZnSm1DWFdXenBield5aW1rX3hUQmhiUERDc0FYeFp6a2xPV05GajBKdWhBVWUxVXpKWmVTNU5kN3g?oc=5"
+      },
+      {
+        "fuente": "Europa Press",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTjFLRi1KUUt0amNVSjgyWFQzOG5OMk41UVJ2M3FxZFVvRGpMaDAtWDZ0RmZHWXdNODFOdDdUVktaM2lXYTJJaF92Q3pRRHQyT2FrYnBaNUhvMk1LSzgxS0YyOG5Ia1lUMXZmNFlmV1lySEpuYkZGMzY3ck1yNXp6bC1JakZPc3lTM2ZzOUd0bkN0aF8yR3E4ZkZGb0ZtMTNJRU03S3F5OUhteGNjRmlrTXUzcElYTHFINkhWMjdjMHhBZzh4b2t0dTUtNHpNNmkyeWtwNXR1WGpUd1ZSMmdVcFE3aHROWmRFc3c?oc=5"
+      },
+      {
+        "fuente": "Kaos en la Red",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNF8teTZPMDlza05BTzZlaEZQOElXbzM0dlllek93WkpLWXIzZUJseHFxRWh1WTNDbm96TGlSdERzWm96Q1dOdGhWOVhtNUxuM2dIQjVyd21NY3hndFNWanpkOE1zN3BJNVRNSEtDWkZsRWplYnF0aVNTcnpBcUsxOERhenFpVlZMTVMyLWlvRzhkYV9HcEUwLUl5N0FvbkpaemFnVlFZdW5POU45a0hNZzlBc3NURHc?oc=5"
+      },
+      {
+        "fuente": "https://insurgente.org/",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczlMRlN6ejNBUzhOY092TVlLcmNHejRxUXJQcmFkcWd2T0ZSQU41eDF6TWdrNTZfQ0F6VFVMUC1HU3VSbEFyMFBUZkhFUDB2U3U1eVE1UnZpR3pjbjdhUElXdkRoYU5NSUV4VzExakdkeDlRV3lTNTF6QThqa1p2eEpweTB1NFRSQW81R2d1YjgtYVRMYlpFcHpFMzMxRHNleW02UWNSZFBkZw?oc=5"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-30",
     "hora": "19:00",
     "horaFin": null,
     "lugar": "Atocha",
